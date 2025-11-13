@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Navigation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <button class="nav-button active" onclick="showContent('home')">Home</button>
+            <button class="nav-button" onclick="showContent('overmij')">Over mij</button>
+            <button class="nav-button" onclick="showContent('projecten')">Projecten</button>
+            <button class="nav-button" onclick="showContent('contact')">Contact</button>
+        </div>
+                <div class="sidebarline">
+             
+        </div>
+        <div class="content">
+            <div id="home" class="content-section active">
+                <div class="home-content">
+                    <h1 id="name">Casper Wijzenbroek</h1> <hr>
+                    <p id="namedesc">software developer</p> <hr> <hr>
+                    <p id="namedesc">html/css, JS, PHP</p>
+                </div>
+                <img src="images/proffoto ver.webp"  id="mainfoto">
+            </div>
+            <div id="overmij" class="content-section">
+               
+                <h1>Wie ben ik?</h1>
+             <div id="descvanmij">
+                <div id="werkfotodiv">
+ <img src="images/werkfoto2.jpg"  id="werkfoto">
+ </div>
+<p class="desctekst">Mijn naam is Casper Wijzenbroek en ik ben 17 jaar. Ik volg een mbo-opleiding Software Development op niveau 4.</p>
+<br class="desctekst">
+<p class="desctekst"> Ik heb deze opleiding gekozen omdat ik al algemene ervaring met computers heb gehad in het verleden, en omdat ik creativiteit en iets unieks maken altijd al leuk heb gevonden.</p>
+<br class="desctekst">
+<p class="desctekst">De mensen in mijn omgeving vinden mij slim, hardwerkend en zelfstandig. Ik ben gemotiveerd en blijf altijd doorwerken totdat mijn werk meer dan voldoende is.</p>
+<br class="desctekst">
+<p class="desctekst">Tijdens mijn stage hoop ik meer ervaring te krijgen in hoe een echte werkomgeving functioneert en hoe ik mijn vaardigheden verder kan aanscherpen, zodat ik in de toekomst mijn creativititeit nog beter kan vormgeven.</p>
+</div>
+            </div>
+            <div id="projecten" class="content-section">
+                <h1>projecten</h1>
+                
+               <div class="infobox"><a href="https://github.com/CasperROC/YahtzeeJS-casper"  target="_blank"> Javascript Yahtzee</a> <p id="infotekst">Een volledig functioneel solospel van yahtzee.</p>  <img src="images/yahtzeeimg.png" class="projimg"> <br> </div>
+               <div class="infobox"><a href="https://github.com/CasperROC/fullstackproject-bestellingen"  target="_blank"> Fullstack Voorraadbeheer</a> <p id="infotekst">Een voorraadbeheerssite waarin je producten per locaties kan bekijken en aanmaken.</p> <img src="images/fullstackimg.png" class="projimg2"> <br> </div>
+               <div class="infobox"><a href="https://github.com/alexljn5/croissant_project"  target="_blank"> Schoolwebsite Teamproject</a> <p id="infotekst">Een schoolwebsite waarin docenten opdrachttickets kunnen aanmaken voor studenten om op te nemen.</p> <img src="images/Tickitimg.png" class="projimg2"> <br> </div>
+            </div>
+            <div id="contact" class="content-section">
+                <h1>Contact</h1>
+                <p>Voelt u vrij om contact met mij op te nemen.</p>
+                <div class="infobox"><p id="infotekst">e-mail: casper.wijzenbroek@icloud.com</p></div>
+                <div class="infobox"><p id="infotekst">linkedIn: <a href="https://github.com/alexljn5/croissant_project"  target="_blank"> Link</a> </p></div>
+                <div class="infobox"><p id="infotekst">telefoonnummer: +31 6 38591788</p></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showContent(sectionId) {
+          
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+        
+            document.querySelectorAll('.nav-button').forEach(button => {
+                button.classList.remove('active');
+            });
+            
+         
+            document.getElementById(sectionId).classList.add('active');
+            
+            document.querySelector(`button[onclick="showContent('${sectionId}')"]`).classList.add('active');
+        }
+    </script>
+</body>
+</html>
